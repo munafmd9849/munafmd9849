@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🔭 I’m currently working on backend-focused projects using Java, Spring Boot, Node.js, and Express.<br>- 🌱 I’m currently learning advanced backend architecture, TypeScript, and scalable system design.<br>- 👯 I’m looking to collaborate on backend and full-stack development projects.<br>- 💬 Ask me about Java, Spring Boot, Node.js, Express, TypeScript, REST APIs, and full-stack web development.<br>- 📫 How to reach me: You can connect with me through GitHub or email.<br>- ⚡ Fun fact: I enjoy building backend systems that power real-world applications.
+🔭 I’m currently working on backend-focused projects using Java, Spring Boot, Node.js, and Express.<br> 🌱 I’m currently learning advanced backend architecture, TypeScript, and scalable system design.<br> 👯 I’m looking to collaborate on backend and full-stack development projects.<br> 💬 Ask me about Java, Spring Boot, Node.js, Express, TypeScript, REST APIs, and full-stack web development.<br> 📫 How to reach me: You can connect with me through GitHub or email.<br> ⚡ Fun fact: I enjoy building backend systems that power real-world applications.
 
 
 ## 🌐 Socials:
